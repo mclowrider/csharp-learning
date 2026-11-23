@@ -36,3 +36,4 @@ Console.Clear();
 Console.WriteLine("Successfully copied array #1 into array #2: \n");
 Console.WriteLine("Contents of array #1: " + string.Join(", ", array1));
 Console.WriteLine("Contents of array #2: " + string.Join(", ", array2));
+
