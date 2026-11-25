@@ -28,7 +28,7 @@ Greetings. My name is Oleh (mclowrider on GitHub), and this is a repository whic
 ## Roadmap and progress
 
 ### 📙 Current book: The C# Player’s Guide by RB Whitacker
-- [ ] **Part 1: The Basics**
+- [x] **Part 1: The Basics**
     - [x] Chapter 1: The C# Programming Language
     - [x] Chapter 2: Getting an IDE
     - [x] Chapter 3: Hello World: Your First Program
@@ -41,8 +41,8 @@ Greetings. My name is Oleh (mclowrider on GitHub), and this is a repository whic
     - [x] Chapter 10: Switches
     - [x] Chapter 11: Looping
     - [x] Chapter 12: Arrays
-    - [ ] Chapter 13: Methods
-    - [ ] Chapter 14: Memory Management
+    - [x] Chapter 13: Methods
+    - [x] Chapter 14: Memory Management
 - [ ] **Part 2: Object-Oriented Programming**
     - [ ] Chapter 15: Object-Oriented Concepts
     - [ ] Chapter 16: Enumerations
@@ -93,7 +93,7 @@ Greetings. My name is Oleh (mclowrider on GitHub), and this is a repository whic
 ### 📗 Current course program: CS50x 2026
 - [ ] **Course**
     - [x] Week 0 - Scratch
-    - [ ] Week 1 - C
+    - [x] Week 1 - C
     - [ ] Week 2 - Arrays
     - [ ] Week 3 - Algorithms
     - [ ] Week 4 - Memory
