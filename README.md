@@ -44,8 +44,8 @@ Greetings. My name is Oleh (mclowrider on GitHub), and this is a repository whic
     - [x] Chapter 13: Methods
     - [x] Chapter 14: Memory Management
 - [ ] **Part 2: Object-Oriented Programming**
-    - [ ] Chapter 15: Object-Oriented Concepts
-    - [ ] Chapter 16: Enumerations
+    - [x] Chapter 15: Object-Oriented Concepts
+    - [x] Chapter 16: Enumerations
     - [ ] Chapter 17: Tuples
     - [ ] Chapter 18: Classes
     - [ ] Chapter 19: Information Hiding
