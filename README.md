@@ -46,7 +46,7 @@ Greetings. My name is Oleh (mclowrider on GitHub), and this is a repository whic
 - [ ] **Part 2: Object-Oriented Programming**
     - [x] Chapter 15: Object-Oriented Concepts
     - [x] Chapter 16: Enumerations
-    - [ ] Chapter 17: Tuples
+    - [x] Chapter 17: Tuples
     - [ ] Chapter 18: Classes
     - [ ] Chapter 19: Information Hiding
     - [ ] Chapter 20: Properties
