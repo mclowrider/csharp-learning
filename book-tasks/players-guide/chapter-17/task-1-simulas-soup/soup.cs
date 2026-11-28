@@ -10,9 +10,11 @@ Hint: You don’t need to convert the enumeration value back to a string. Simply
 enumeration value with Write or WriteLine will display the name of the enumeration value
 */
 
+
 FoodType currentType;
 MainIngredient currentIngredient; 
 Seasoning currentSeasoning;
+
 
 while (true)
 {
@@ -58,6 +60,7 @@ while (true)
 
 var soup = (currentType, currentIngredient, currentSeasoning);
 Console.WriteLine($"You get a {soup.currentSeasoning} {soup.currentIngredient} {soup.currentType}!");
+
 
 
 
