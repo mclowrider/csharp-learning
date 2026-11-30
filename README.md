@@ -48,7 +48,7 @@ Greetings. My name is Oleh (mclowrider on GitHub), and this is a repository whic
     - [x] Chapter 16: Enumerations
     - [x] Chapter 17: Tuples
     - [x] Chapter 18: Classes
-    - [ ] Chapter 19: Information Hiding
+    - [x] Chapter 19: Information Hiding
     - [ ] Chapter 20: Properties
     - [ ] Chapter 21: Static
     - [ ] Chapter 22: Null References
