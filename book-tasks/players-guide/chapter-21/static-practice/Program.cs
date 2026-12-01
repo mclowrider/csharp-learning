@@ -10,11 +10,16 @@ public class Scoring
 {
     private static readonly int PointThresholdPerfect = 40_000;
     public int PlayerPoints { get; set;}
+    private static readonly string? s = null;
 
     public Scoring()
     {
     }
 
+    public string? Retunrer()
+    {
+        return s ?? "Null value"; 
+    }
     public static Scoring Create(int points)
     {
         return new Scoring(){PlayerPoints = points};
