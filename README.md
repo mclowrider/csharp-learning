@@ -50,7 +50,7 @@ Greetings. My name is Oleh (mclowrider on GitHub), and this is a repository whic
     - [x] Chapter 18: Classes
     - [x] Chapter 19: Information Hiding
     - [x] Chapter 20: Properties
-    - [ ] Chapter 21: Static
+    - [x] Chapter 21: Static
     - [ ] Chapter 22: Null References
     - [ ] Chapter 23: Object-Oriented Design
     - [ ] Chapter 24: The Catacombs of the Class
