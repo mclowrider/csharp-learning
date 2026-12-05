@@ -3,36 +3,36 @@
 class-collaborator -- Origin
 */
 
-Origin origin = new Origin(0, 1);
-Point point1 = new Point (8, 8);
-Console.WriteLine(point1.GetPosition() + " asdasd " + origin.GetCoordinate());
+Origin origin = new Origin(0, 2);
+Point point1 = new Point (22, -8);
+
+Console.WriteLine(point1.DistanceFromOrigin(origin.GetPosition(), point1.GetPosition()));
 
 
 public class Origin
 {
-    public int A { get; set; } = 0;
-    public int B { get; set; } = 0;
-
-    public (int A, int B) Coordinate => (A, B);
+    private int X { get; set; } = 0;
+    private int Y { get; set; } = 0;
 
 
     public Origin()
     {
     }
-    public Origin(int a, int b)
+    public Origin(int x, int y)
     {
-        A = a;
-        B = b;
+        X = x;
+        Y = y;
     }
 
-    public (int, int) GetCoordinate() => Coordinate;
+    public (int, int) GetPosition() => (X, Y);
+
 }
 
 
 public class Point
 {
-    public int X { get; set; }
-    public int Y { get; set; }
+    private int X { get; set; } = 0;
+    private int Y { get; set; } = 0;
 
     public Point()
     {
@@ -45,15 +45,11 @@ public class Point
     }
 
     public (int, int) GetPosition() => (X, Y);
-    public int DistanceFromOrigin(int a, int b, int x, int y)
+    public double DistanceFromOrigin((int a, int b) origin, (int x, int y) point) // Returns Point to Origin distance
     {
-        int distance = (a-x) + (b-y);
+        double distance = Math.Sqrt(Math.Pow((point.Item1 - origin.Item1), 2) + Math.Pow((point.Item2 - origin.Item2), 2));
+        distance = Math.Abs(distance);
         return distance;
     }
 
-}
-
-public class DistanceCalculator
-{
-    
 }
