@@ -1,5 +1,5 @@
 ﻿
-Color color = new Color(1, 2);
+Color color = new Color(1, 555);
 Color purple = Color.Purple();
 Console.WriteLine($"{color.Values}, {purple.Values}");
 
@@ -9,7 +9,7 @@ public class Color
 
     public Color(int r = 0, int g = 0, int b = 0)
     {
-        Values = (r, g, b);
+        Values = (Math.Clamp(r, 0, 255), Math.Clamp(g, 0, 255), Math.Clamp(b, 0, 255));
     }
 
     // public (int, int, int) GetValues()
