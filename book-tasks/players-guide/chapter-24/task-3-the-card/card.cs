@@ -4,17 +4,13 @@
 and a rank (the numbers 1 through 10, followed by the symbols $, %, ^, and &).*/
 
 Card joker = new(Color.Red, Rank.Ampersand);
-Card random = Card.Randomize();
-Card random1 = Card.Randomize();
-Card random2 = Card.Randomize();
-Card random3 = Card.Randomize();
-Card random4 = Card.Randomize();
 Console.WriteLine($"Your card is The {joker.CardColor} {joker.CardRank}. {joker.GetMast()}");
 
-Card[] randoms = [ random, random1, random2, random3, random4 ];
-for (int i = 0; i < 5; i++)
+Card random = Card.Randomize();
+for (int i = 0; i < 10; i++)
 {
-    Console.WriteLine($"The next random card is The {randoms[i].CardColor} {randoms[i].CardRank}. {randoms[i].GetMast()}");
+    random = Card.Randomize();
+    Console.WriteLine($"The next random card is The {random.CardColor} {random.CardRank}. {random.GetMast()}");
 }
 
 public class Card
@@ -39,11 +35,11 @@ public class Card
     {
         if (CardRank <= (Rank)10)
         {
-            return "This is not a face card.";
+            return "This is not a 'face' card.";
         }
         else if (CardRank > (Rank)10)
         {
-            return "This is a face card.";
+            return "This is a 'face' card.";
         }
         return null;
     }
