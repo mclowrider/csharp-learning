@@ -1,8 +1,8 @@
 ﻿
-Console.WriteLine("Please set a new password:\n(password may only contain digits, uppercase, and lowercase letters, with a length of 8-16 characters)\n");
+Console.WriteLine("Please set a new password:\n(password needs to contain digits, uppercase, and lowercase letters, with a length of 8-16 characters)\n");
 Password userPassword = new(Console.ReadLine());
 Console.WriteLine($"Validity = {userPassword.IsValid}, password = {userPassword.GetPassword()}");
-
+// PasswordValidator.Validate(userPassword.GetPassword());
 
 
 
@@ -14,10 +14,8 @@ public class PasswordValidator
 
     public static bool Validate(string? password)
     {
-        if (password == null) 
-        {
-            return false;
-        }
+        if (password == null) return false;
+        
         bool hasUppercase = false;
         bool hasLowercase = false;
         bool hasDigit = false;
@@ -41,7 +39,8 @@ public class PasswordValidator
             else
             {
                 hasSpecial = true;
-                break;
+                Console.WriteLine("Invalid password. Password has to contain lowercase letters, uppercase letters, and digits.");
+                return false;
             }
         }
         if (count < 8 || count > 16) return false;
@@ -53,7 +52,6 @@ public class PasswordValidator
         }
         else
         {
-            Console.WriteLine("Invalid password. Please only use lowercase, uppercase letters and digits.");
             return false;
         }
     }

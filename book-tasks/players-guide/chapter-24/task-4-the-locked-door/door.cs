@@ -1,7 +1,7 @@
 ﻿
 // Testing section -- use the Door class
 Console.WriteLine("Create a password for this door: ");
-string pwd = Console.ReadLine();
+string? pwd = Console.ReadLine();
 Door myDoor = new(pwd);
 Console.WriteLine(myDoor.Current);
 myDoor.Act(Door.Action.Open);
@@ -56,7 +56,7 @@ public class Door
                 break;
             }
         }
-        return _passcode;
+        return _passcode ?? "0000";
     }
 
     public State Act(Action s)
@@ -64,7 +64,7 @@ public class Door
         if (Current == State.Locked && s == Action.Unlock)
         {
             Console.WriteLine("Enter the passcode: ");
-            string passcode = Console.ReadLine();
+            string? passcode = Console.ReadLine();
             if (passcode == _passcode)
             {
                 Current = State.Unlocked;
